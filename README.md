@@ -93,3 +93,13 @@
 本專案採用 MIT License，詳見 [LICENSE](LICENSE)。創作者：HHHuang。
 
 This project is licensed under the MIT License. See [LICENSE](LICENSE). Creator: HHHuang.
+
+## AI Agent / Skill / MCP
+
+- **Skill**：[SKILL.md](SKILL.md) — AI agent 操作指南（觸發情境、本機產生資料/預覽、靜態資料介面、限制與安全）。本專案無後端伺服器，對外介面為部署網站的唯讀 `data.json`；非官方彙整，實際申請以水務局官方網站為準，不代辦申請、不輸入個人資料。
+- **API**：[docs/API.md](docs/API.md) — 依實際產生腳本與前端盤點的靜態檔案表、curl/jq 範例與欄位說明。
+- **MCP**：本專案**未內建 MCP server**；建議 tool 映射與靜態檔案 wrapper 範例見 [mcp/README.md](mcp/README.md)。
+
+- **Skill**: [SKILL.md](SKILL.md) — AI agent operating guide (triggers, local data generation/preview, static-data interface, limitations & safety). No backend server; the interface is the read-only `data.json`. Unofficial aggregation — official applications go through the bureau website; never submit applications or personal data on the user's behalf.
+- **API**: [docs/API.md](docs/API.md) — static-file table inventoried from the actual generator/front-end, curl/jq examples, field reference.
+- **MCP**: no built-in MCP server; see [mcp/README.md](mcp/README.md) for a suggested tool mapping and wrapper example.
