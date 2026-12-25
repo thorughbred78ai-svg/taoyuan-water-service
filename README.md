@@ -87,3 +87,9 @@
 ## 授權
 
 本專案採用 MIT License 授權。資料來源為桃園市政府水務局官方網站。
+
+## 授權 / License
+
+本專案採用 MIT License，詳見 [LICENSE](LICENSE)。創作者：HHHuang。
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE). Creator: HHHuang.
