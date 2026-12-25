@@ -84,6 +84,13 @@
 - **GitHub Pages**：靜態網站託管
 - **純 HTML/CSS/JavaScript**：前端無需任何框架，開啟即看
 
+## Telegram 查詢與推播範例
+
+[`telegram/`](telegram/) 提供標準函式庫 Python Bot 範例：`/services`、`/faq`、`/regulations`、`/contact` 指令查詢部署站靜態 `data.json` 與新增項目訂閱推播。token 只走環境變數、chat id 白名單，詳見 [telegram/README.md](telegram/README.md)。
+
+### Telegram query & push example
+
+[`telegram/`](telegram/) contains a standard-library Python bot example: `/services`, `/faq`, `/regulations`, `/contact` queries against the deployed static `data.json` plus new-item subscription pushes. Token via environment only, chat-ID allow-list; see [telegram/README.md](telegram/README.md).
 ## 授權
 
 本專案採用 MIT License 授權。資料來源為桃園市政府水務局官方網站。
