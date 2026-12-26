@@ -1,3 +1,17 @@
+# Taoyuan Water Service — Citizen water info in one portal
+
+> **Pain point:** Residents hunt across bureau pages for water services. This portal gathers Taoyuan Water Resources Bureau public information.
+
+[English](#english) | [繁體中文](#zh-tw)
+
+**One-line install:** `git clone https://github.com/thorughbred78ai-svg/taoyuan-water-service && cd taoyuan-water-service  # see README below / GitHub Pages`
+
+**Ecosystem:** [Taiwan GIS AI](https://github.com/thorughbred78ai-svg/taiwan-gis-ai) · [Gov Data MCP](https://github.com/thorughbred78ai-svg/taiwan-gov-data-mcp) · [Showcase](https://thorughbred78ai-svg.github.io/)
+
+---
+
+<a id="zh-tw"></a>
+
 # taoyuan-water-service
 # 桃園市政府水務局便民資訊服務
 
