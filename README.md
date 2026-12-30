@@ -128,3 +128,10 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE). Creator:
 - **Skill**: [SKILL.md](SKILL.md) — AI agent operating guide (triggers, local data generation/preview, static-data interface, limitations & safety). No backend server; the interface is the read-only `data.json`. Unofficial aggregation — official applications go through the bureau website; never submit applications or personal data on the user's behalf.
 - **API**: [docs/API.md](docs/API.md) — static-file table inventoried from the actual generator/front-end, curl/jq examples, field reference.
 - **MCP**: no built-in MCP server; see [mcp/README.md](mcp/README.md) for a suggested tool mapping and wrapper example.
+
+---
+
+## Offline behaviour / 離線行為
+
+- 繁體中文：本機服務與內嵌 UI 可離線開啟，但上游資料查詢需連線至官方來源（部分來源另需 API 金鑰）；斷網或來源失敗時資料無法更新、可能缺漏或過期，不得視為即時狀態或安全結論（無法判讀不等於安全）。本套未提供 service worker 離線快取。
+- English: The local service and embedded UI open offline, but upstream data queries require reaching the official sources (some also need an API key); when the network or a source fails the data cannot update and may be missing or stale — never treat it as live state or a safety conclusion (cannot-judge is not safe). No service-worker offline cache is provided.
