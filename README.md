@@ -8,6 +8,8 @@
 
 **One-line install:** `git clone https://github.com/thorughbred78ai-svg/taoyuan-water-service && cd taoyuan-water-service  # see README below / GitHub Pages`
 
+![Screenshot](docs/screenshot.png)
+
 **Ecosystem:** [Taiwan GIS AI](https://github.com/thorughbred78ai-svg/taiwan-gis-ai) · [Gov Data MCP](https://github.com/thorughbred78ai-svg/taiwan-gov-data-mcp) · [Showcase](https://thorughbred78ai-svg.github.io/)
 
 ---
