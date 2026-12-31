@@ -1,6 +1,6 @@
 # Telegram 查詢與推播範例 / Telegram query & push example
 
-以 Python 標準函式庫（免安裝套件）讀取本專案部署網站的靜態 `data.json`（便民服務、FAQ、法規、聯絡資訊），提供 Telegram 指令查詢與新增項目訂閱推播。本專案無後端伺服器；非官方彙整，實際申請與公告以水務局官方網站為準，本 bot 不代辦申請、不輸入個人資料。
+以 Python 標準函式庫（免安裝套件）讀取本專案部署網站的靜態 `data.json`（便民服務、FAQ、法規、聯絡資訊），提供 Telegram 指令查詢與新增項目訂閱推播。本專案無後端伺服器；非官方彙整，實際申請與公告以水務主管機關官方網站為準，本 bot 不代辦申請、不輸入個人資料。
 
 A standard-library-only Python example that reads this project's deployed static `data.json` (services, FAQ, regulations, contacts) for Telegram queries and new-item subscription pushes. No backend server; unofficial aggregation — official applications go through the bureau website.
 
