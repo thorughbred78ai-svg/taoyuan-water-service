@@ -1,5 +1,8 @@
 # Taiwan Water Service — Citizen water info in one portal
 
+> **Maintenance status: frozen / 維護狀態：凍結。** No new features; security/dependency fixes only. For active development see [taiwan-gov-application-portal](https://github.com/thorughbred78ai-svg/taiwan-gov-application-portal) (Taiwan government application portal). 本專案已凍結新功能，僅修安全與依賴問題；現役開發請見 [taiwan-gov-application-portal](https://github.com/thorughbred78ai-svg/taiwan-gov-application-portal)。
+
+
 <a id="english"></a>
 
 > **Pain point:** Residents hunt across bureau pages for water services. This portal gathers Taoyuan Water Resources Bureau public information.
